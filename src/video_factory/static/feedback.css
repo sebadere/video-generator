@@ -1,0 +1,26 @@
+.feedback-editor{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.feedback-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.feedback-heading label{font-size:13px;font-weight:700;color:var(--ink)}
+.feedback-status{font-size:10px;color:#66705e;background:#edf0e7;padding:4px 7px;border-radius:5px}
+.feedback-status[data-status="pending"]{background:#f4edd7;color:#795e28}
+.feedback-status[data-status="applied"]{background:#e9f2db;color:#49672c}
+.feedback-status[data-status="blocked"]{background:#f8e7df;color:#934c37}
+.feedback-help,.feedback-note{font-size:11px;color:#687563;line-height:1.6;margin-top:8px}
+.feedback-input{display:block;width:100%;min-height:100px;max-height:420px;resize:vertical;margin:12px 0 7px;padding:12px;border:1px solid #ccd4c5;border-radius:8px;background:#fffffd;color:var(--ink);font-size:13px;line-height:1.6}
+.feedback-input::placeholder{color:#7c8875}
+.feedback-version{font-size:10px;color:#6d7965;margin-top:6px}
+.feedback-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.feedback-count{font-size:10px;color:#6d7965;white-space:nowrap}
+.feedback-message{min-height:19px;font-size:11px;color:#49672c;margin-top:8px;overflow-wrap:anywhere}
+.feedback-message-error{color:#a6473c}
+.feedback-conflict{margin:12px 0;padding:12px;background:#fbf1de;border:1px solid #ead7b4;border-radius:8px;color:#74562d;font-size:12px}
+.feedback-conflict button{margin-top:9px;white-space:normal;text-align:left}
+.feedback-history{margin-top:12px;font-size:11px}
+.feedback-history summary{cursor:pointer;color:#4e6b3b;font-weight:600}
+.feedback-history-list{padding:0;list-style:none;margin:12px 0 0;display:grid;gap:12px}
+.feedback-history-list li{border-left:2px solid #dbe4ce;padding-left:12px}
+.feedback-history-meta{font-size:10px;color:#66745c}
+.feedback-history-comment{font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0}
+.feedback-blocked-reason{font-size:11px;color:#94573a;margin-top:6px;overflow-wrap:anywhere}
+.feedback-editor .button:disabled{cursor:default}
+.feedback-retry{font-size:11px}

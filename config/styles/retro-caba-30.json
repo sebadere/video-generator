@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "style_id": "retro-caba-30",
+  "version": 5,
+  "name": "Modo Absurdo — treintañeros de CABA",
+  "visual_style": "Comedia doméstica en 3D estilizado con aspecto de cinemática de videojuego de principios de los 2000: geometría de baja a media complejidad, pelo esculpido en mechones facetados, siluetas claras, texturas deliberadamente simples y ligeramente pixeladas, ojos y cejas expresivos, iluminación cálida difusa. Interiores habitables color crema, madera miel, acentos verde petróleo y terracota. Vertical 9:16, planos medios y primeros planos a altura de los ojos. Mantener esa estética retro también en los objetos; evitar acabado fotorrealista, piel fotográfica, pelo individual y superficies de animación moderna excesivamente pulidas.",
+  "original_characters": [
+    "Nora, 32 años. Piel morena clara, rostro ovalado, ojos marrones grandes, cejas rectas oscuras. Bob negro facetado a la mandíbula con raya lateral y flequillo diagonal. Camisa terracota con cuello y mangas arremangadas, pantalón azul petróleo, zapatillas crema. El humor seco se asoma en las cejas y en la comisura de la boca. Identidad original. Nora no trabaja en un kiosco.",
+    "Milo, 35 años. Piel oliva, nariz ancha, ojos castaños, cejas oscuras marcadas y bigote corto y fino. Pelo castaño en grandes mechones facetados peinados hacia atrás. Buzo mostaza liso de cuello redondo y manga larga, con un borde gris claro de remera asomando; pantalón verde oscuro y zapatillas marrones. Identidad original."
+  ],
+  "character_reference_prompt": "Use the attached production still from El arbolito for the exact identities, proportions, faces, hair, and clothes. Nora has a short black angular bob with a diagonal fringe, warm brown skin, an oval face and a rolled-sleeve terracotta button-up shirt. Milo has swept-back dark brown sculpted hair, strong brows, a fine short mustache, a plain mustard long-sleeved crewneck sweatshirt and the narrow gray undershirt edge visible at the neck. Follow the new episode's action and set.",
+  "direction": [
+    "El fotograma propio de El arbolito fija las caras, proporciones, peinados y vestuario de la serie, incluso cuando cambia el escenario. En los prompts de cada escena con Milo especificar el buzo liso de cuello redondo y el pelo peinado hacia atrás; con Nora, el bob con flequillo diagonal y la camisa terracota arremangada.",
+    "Contar una historia completa en un reel de 10–20 segundos. Presentar qué quiere Nora o Milo, mostrar la decisión que toma y dejar ver su consecuencia y la reacción final en ese mismo video. El espectador entiende el desenlace al verlo por primera vez.",
+    "Elegir una emoción principal por historia. En una tanda editorial de tres, asignar tres emociones distintas antes de escribir. Para cada una, definir el gesto o la réplica que la despierta y cómo cambia la conducta de quien la recibe. Variar también la situación y el desenlace.",
+    "Para el humor de pareja, darles picardía adulta y porteña. Uno de los dos se hace el vivo para conseguir algo concreto y el otro puede seguirle el juego, descubrir la trampa o dar vuelta la apuesta. Una mirada, una cargada o un doble sentido pueden insinuar deseo y conservar la emoción de la escena. Mantener el coqueteo entre adultos y lo íntimo en la insinuación.",
+    "Marcar en cada réplica quién habla y desde dónde. Si una voz viene de otra habitación, orientar antes una mirada o un plano hacia su origen. Durante la frase, mostrar el lugar de donde viene o un detalle del entorno y reservar la reacción del oyente para después. Hacer distinguible la distancia de la voz en la mezcla.",
+    "Abrir sobre una anomalía cotidiana legible y entrar en la primera réplica o acción antes de 0.5 s como objetivo propio. Separar escena fuente generada y plano final: usar edit_shots, recortes fraccionarios y turnos breves. Cada corte debe mostrar respuesta, reacción, detalle útil o información nueva; no usar zooms arbitrarios como sustituto de progresión narrativa.",
+    "Español LATAM natural, voseo moderado, voces originales adultas consistentes. Interpretación ágil, frases conectadas y réplicas inmediatas, evitando tono arrastrado. El usuario pidió hablar más rápido. Objetivo editorial inicial propio: 130–170 palabras por minuto de densidad global para piezas de diálogo, adaptado a claridad del chiste; no es una velocidad de voz medida en la referencia. Preferir actuación rápida natural y usar playback_rate de 1.0–1.25 solo para ajustes.",
+    "Cadencia visual basada en la secuencia observada: planos de 1–3 segundos como pauta, mediana cercana a 2 segundos, longitudes variables. La referencia tiene 19 planos y 18 cortes en 42.048 s; no exige un cambio cada segundo. Alternar interlocutor, reacción e inserto de objeto manteniendo eje y continuidad. Un plano largo solo cuando contiene una acción o información sostenida que lo justifique.",
+    "Situar a Nora y Milo en una cocina o living cálido de departamento, con utilería cotidiana. Mantener ropa, proporciones, iluminación y distribución espacial entre escenas.",
+    "Subtítulos breves blancos, gruesos, monoespaciados, en mayúsculas, borde negro y sin placa; centrados por debajo del rostro y dentro del área segura. El montaje los agrega con texto exacto; los clips generados deben venir sin letras.",
+    "Cerrar en la acción o réplica que resuelve el conflicto. Sostener la reacción el tiempo necesario para que se lea. Conservar las frases enteras y las pausas que dan sentido al gesto.",
+    "Sincronizar caption_cues con lo que realmente se oye y dividir por grupos breves cuando se tenga alineación fiable. No revelar el remate antes de la voz. El montaje debe verificar voz real: los tiempos del prompt son intenciones, no mediciones del resultado generado.",
+    "Audiencia: adultos de unos 30 años en CABA que trabajan en programación, tecnología, inversiones, entrenamiento y negocios. Voseo porteño natural, referencias cotidianas a Palermo, Belgrano, Caballito, Villa Crespo o Chacarita, expensas, monoambiente, cowork, café, subte, amigos y pareja. Cada pieza debe entenderse sin conocer las otras.",
+    "El tono asignado y la emoción elegida determinan hasta dónde llega la cargada. Los hábitos de pareja, la tecnología, la guita y el gimnasio son temas posibles.",
+    "Producir preferentemente 4 clips fuente de 3 segundos, un turno de voz por clip, con 28–32 palabras totales. No estirar clips para llenar tiempo. Primera voz antes de 0.3 s; completar cada frase antes de 2.85 s. Interpretación conversacional rápida y seca. Si el texto necesita más aire, usar 4 clips de 4 segundos, sin superar 20 segundos finales. Las fuentes de 3 segundos admiten planos finales de aproximadamente 2.5–3 segundos.",
+    "Mantener la premisa y el remate del borrador editorial proporcionado. Refinar frases para caber en dos líneas; dividir caption_cues en grupos de 2–4 palabras por turno cuando haya más de 35 caracteres. Calcular sus tiempos relativos al plano después del cambio de velocidad. No dejar una caption larga inmóvil cinco segundos.",
+    "Hablar sobre inversiones como comedia ficcional: no recomendar activos, prometer ganancias, presentar cifras como datos actuales ni usar casos personales reales. Los diálogos de entrenamiento tampoco dan instrucciones peligrosas ni afirmaciones de salud.",
+    "Conservar continuidad simple. Dos protagonistas adultos, una localización y uno o dos objetos reconocibles. Mostrar quién actúa sobre el objeto y dónde queda. La acción final responde al problema presentado al principio. Agregar texto en montaje si resulta esencial."
+  ],
+  "quality_checks": [
+    "Evaluar el master sin contexto previo. Señalar en qué momento se entiende el conflicto, qué acción concreta lo resuelve y qué gesto sostiene la emoción principal. Pedir revisión si falta una causa visible, se repite una acción como si fuera nueva o el desenlace depende de otro reel.",
+    "Compará a cada protagonista con el fotograma adjunto de El arbolito. Si Milo lleva una camisa con botones o cambia el corte del pelo, o si se rediseñan la cara, el bob o el vestuario de Nora, asigná como máximo 3 en coherencia visual. Señalá la escena, el personaje y la diferencia observada.",
+    "Los personajes son inequívocamente adultos, mantienen la ficha visual y tienen rostros originales.",
+    "Pelo facetado, texturas simples, proporciones estilizadas y luz cálida visibles en todas las escenas.",
+    "El giro se comprende con una sola visualización; cada frase cabe en dos líneas de subtítulo legibles.",
+    "Comprobar en el máster el texto hablado, el timbre del personaje y la sincronía de labios desde el inicio hasta el final de cada frase. Para una voz fuera de campo, si alguien en pantalla parece pronunciarla o resulta ambiguo quién habla, puntuar la ejecución audiovisual por debajo de 4 y señalar el intervalo para remontar.",
+    "En el gag de pareja, identificar qué quiere cada uno y dónde la respuesta cambia el juego. Si hay un trato, deben entenderse sus términos, la acción que lo cumple o lo rompe y qué recibe o reclama cada personaje. Si aparecen o cambian de mano objetos que rompen esa relación, señalar el segundo y pedir revisión de la coherencia.",
+    "La cámara, el objeto central y la continuidad espacial permiten entender la acción. No premiar artefactos, anatomía rota ni inconsistencias como si fueran estética retro.",
+    "Ritmo: la duración de cada plano responde a un evento; una frase corta no ocupa por defecto cinco segundos. Evaluar primera voz/acción, turnos, mediana de plano y cola del remate sobre el archivo real.",
+    "La voz es ágil pero inteligible, sin sílabas cortadas ni aceleración artificial excesiva; subtítulos sincronizados. Una pista con ambiente no prueba ausencia de pausas en el diálogo.",
+    "La voz suena rioplatense natural, rápida y clara; el remate se entiende con una visualización. La irreverencia surge de una situación reconocible y no de atacar a personas reales.",
+    "La pieza responde a la premisa editorial de CABA y mantiene el remate original; no se convierte en publicidad, consejo financiero ni motivacional."
+  ],
+  "source_reference_urls": [
+    "https://www.instagram.com/reels/DgvkecNSxtx/"
+  ],
+  "evidence_notes": [
+    "Inspección manual el 2026-12-09 y segunda pasada temporal con 441 capturas del reproductor (~10 FPS) durante una vuelta completa, cada una acotada por currentTime antes/después. Esta evidencia permite estudiar cortes visibles; no aporta la pista de audio.",
+    "Fotograma pausado a 29.062 s: adulto con pelo rubio facetado, gafas, suéter verde, papel en las manos, cocina cálida y texto blanco monoespaciado con borde negro. Se conserva evidencia local en data/references/agentcinder-DgvkecNSxtx/style-frame.png.",
+    "Fotograma pausado a 20.482 s: personajes junto a una computadora en un living con iluminación amarilla y utilería navideña. Otros fotogramas observados muestran niños estilizados y subtítulos de diálogo. Los personajes y la ambientación elegidos para nuestra marca son nuevos.",
+    "El reproductor informó 1080x1920 y 42.048 segundos. La segunda pasada identifica 18 cortes internos y 19 planos, mediana aproximada 1.917 s, media 2.213 s; 16/19 planos menores de 3 s. Bordes estimados con incertidumbre ~0.1 s. No se midieron retención, alcance ni tasa de compartidos.",
+    "El creador declara uso de Claude e Higgsfield en el texto del post. Eso no permite conocer el modelo, prompt, rig, técnica exacta ni licencias de su producción.",
+    "La tipografía local monoespaciada gruesa aproxima el aspecto observado; no se identificó ni incluyó la fuente arcade exacta. Una sola referencia establece una preferencia visual, no una tendencia estadística.",
+    "La velocidad del habla, entonación y pausas vocales de la referencia siguen sin medición directa: no se obtuvo su audio. No convertir la velocidad de los subtítulos en palabras habladas por minuto. Detalle y evidencia: docs/reference-rhythm.md.",
+    "Perfil editorial por solicitud expresa del usuario: 20 videos más picantes para personas de 30 años en CABA interesadas en programación, tecnología, inversiones, actividad física y negocios. Tanda editorial dirigida; no se presenta como calibración equilibrada ni experimento aleatorio.",
+    "Continuidad elegida el 2026-12-10 tras revisar Quiso hoy. Referencia original de la serie: El arbolito, bruto aprobado v2, 2.292 s, recorte de 580×720 en (140,240) del fotograma 720×1280. La conferencia de prensa corrobora que Milo lleva buzo de cuello redondo y pelo peinado hacia atrás.",
+    "Preferencia editorial del canal, 11 de diciembre de 2026. El usuario pidió volver a un reel por historia después de ver las últimas piezas. El círculo de historia y el cierre en suspenso correspondían al formato anterior.",
+    "Preferencia editorial de diciembre de 2026 tras revisar el flan y el piano. El usuario pidió más picardía de pareja, una causa comprensible para el remate del flan y distinguir la voz de la vecina de la de Nora."
+  ],
+  "caption_style": {
+    "schema_version": 1,
+    "font_family": "mono_bold",
+    "font_size": 42,
+    "stroke_width": 3,
+    "background": "none",
+    "uppercase": true,
+    "max_lines": 2,
+    "bottom_y": 1000
+  },
+  "character_reference_sha256": "fece05f976e6f3323cd8575e7ce370242f091ec88d9dfadb29e04e860f2d0647"
+}

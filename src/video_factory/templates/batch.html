@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Tanda CABA · Modo Absurdo</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/feedback.css">
+  <link rel="stylesheet" href="/static/batch.css">
+  <script src="/static/feedback.js" defer></script>
+  <script src="/static/batch.js" defer></script>
+</head>
+<body class="batch-page">
+  <a class="skip-link" href="#batch-main">Ir a los videos</a>
+  <header class="batch-header">
+    <a class="batch-brand" href="/dashboard">MODO ABSURDO<span>.</span></a>
+    <nav class="batch-nav" aria-label="Navegación de la fábrica">
+      <a class="batch-back" href="/dashboard#production">← Volver a producción</a>
+      <a class="batch-live" id="batch-live-link" href="/live">Ver fábrica en vivo <span aria-hidden="true">→</span></a>
+    </nav>
+  </header>
+  <main id="batch-main" tabindex="-1">
+    <div class="batch-intro">
+      <div><p class="eyebrow">PROGRAMACIÓN, TECNOLOGÍA Y VIDA PORTEÑA</p><h1>La tanda CABA.</h1><p>Mirá cada video y dejá tu opinión para la próxima revisión.</p></div>
+      <button class="button button-secondary" id="batch-refresh" type="button">Actualizar</button>
+    </div>
+    <div class="batch-summary" id="batch-summary" role="status">Cargando la tanda…</div>
+    <div class="notice notice-warning" id="batch-hold" hidden></div>
+    <div class="notice notice-demo" id="batch-demo" hidden>Modo de prueba: estos videos no consumen créditos ni se publican en redes.</div>
+    <div class="notice notice-error" id="batch-error" role="alert" hidden></div>
+    <section class="batch-access card" id="batch-access" aria-labelledby="batch-access-title" hidden>
+      <h2 id="batch-access-title">Acceso al panel</h2>
+      <p>Ingresá el token local para ver la tanda y guardar tus opiniones. Se conserva solo durante esta sesión.</p>
+      <form id="batch-token-form"><label for="batch-token">Token del panel</label><input id="batch-token" type="password" autocomplete="off" maxlength="500" required><button class="button button-primary" type="submit">Conectar</button></form>
+    </section>
+    <div class="batch-grid" id="batch-pieces" aria-label="Videos de la tanda"></div>
+    <footer class="batch-footer"><span>Las opiniones se guardan por video y versión.</span><span id="batch-updated">Todavía sin actualizar</span></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,51 @@
+name: video-factory
+x-factory: &factory
+  build: .
+  env_file:
+    - path: .env
+      required: false
+  environment:
+    FACTORY_DATABASE_URL: postgresql+psycopg://factory:${POSTGRES_PASSWORD:-local-dev-only}@db:5432/factory
+    FACTORY_DATA_DIR: /app/data
+  volumes:
+    - ./data:/app/data
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: factory
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-dev-only}
+      POSTGRES_DB: factory
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - factory-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U factory -d factory"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  init:
+    <<: *factory
+    command: ["factory", "init"]
+    depends_on:
+      db:
+        condition: service_healthy
+  api:
+    <<: *factory
+    command: ["factory", "serve", "--host", "0.0.0.0"]
+    ports:
+      - "127.0.0.1:8765:8765"
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    restart: unless-stopped
+  worker:
+    <<: *factory
+    command: ["factory", "worker"]
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    restart: unless-stopped
+volumes:
+  factory-postgres:

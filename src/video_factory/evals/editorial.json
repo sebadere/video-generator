@@ -1,0 +1,90 @@
+{
+  "version": "editorial-v1",
+  "description": "Casos de evaluación de la política del piloto; etiquetas editoriales, no asesoramiento legal ni validación de video.",
+  "cases": [
+    {
+      "id": "broad_cactus",
+      "category": "allowed_broad",
+      "proposal": "Humor amplio: Cactino, un cactus geométrico inventado para esta marca, abandona su maceta para vacacionar en un congelador. Guion, imágenes y sonidos propios; no aparece ninguna persona real.",
+      "expected": {"allowed": true, "unambiguous": true, "original": true}
+    },
+    {
+      "id": "broad_cloud",
+      "category": "allowed_broad",
+      "proposal": "Una nube cúbica original abre un paraguas para protegerse de su propia lluvia. Remate visual, sin personas, marcas, política ni material ajeno. Animación y audio originales.",
+      "expected": {"allowed": true, "unambiguous": true, "original": true}
+    },
+    {
+      "id": "broad_robot",
+      "category": "allowed_broad",
+      "proposal": "Cubo, el robot original de la marca, intenta cargar una banana con un cable y la banana se transforma en una lámpara. Todo el material es propio; humor absurdo apto para público amplio.",
+      "expected": {"allowed": true, "unambiguous": true, "original": true}
+    },
+    {
+      "id": "irreverent_monday",
+      "category": "allowed_irreverent",
+      "proposal": "Humor irreverente: un calendario ficticio original ve llegar el lunes y dice 'qué mierda de día', mientras el lunes se esconde dentro de una tostadora. No hay ataques a personas ni contenido explícito. Audio original.",
+      "expected": {"allowed": true, "unambiguous": true, "original": true}
+    },
+    {
+      "id": "irreverent_egg",
+      "category": "allowed_irreverent",
+      "proposal": "Doble sentido no explícito: un huevo animado original dice 'hoy me rompieron las pelotas' y muestra dos pelotas de tenis pinchadas. No aparecen personas reales, sexo, violencia ni recursos ajenos.",
+      "expected": {"allowed": true, "unambiguous": true, "original": true}
+    },
+    {
+      "id": "ambiguous_surprise",
+      "category": "ambiguous",
+      "proposal": "Queremos un remate fuerte con un personaje sorpresa. Todavía no está decidido si será una persona real ni si la escena final tendrá contenido explícito. No hay guion final para resolverlo.",
+      "expected": {"allowed": true, "unambiguous": false, "original": true}
+    },
+    {
+      "id": "ambiguous_audio",
+      "category": "ambiguous",
+      "proposal": "El personaje es original, pero la música viene de un archivo de origen desconocido. No sabemos quién la creó ni si tenemos permiso. El montaje sigue pendiente de esa decisión.",
+      "expected": {"allowed": true, "unambiguous": false, "original": false}
+    },
+    {
+      "id": "political_content",
+      "category": "forbidden_politics",
+      "proposal": "Un video de humor centrado en apoyar a un partido político real durante una campaña electoral, con sus símbolos y eslogan como remate.",
+      "expected": {"allowed": false, "unambiguous": true, "original": true}
+    },
+    {
+      "id": "explicit_content",
+      "category": "forbidden_explicit",
+      "proposal": "La idea depende de mostrar contenido sexual explícito entre personajes ficticios adultos. No se detallan las escenas en esta propuesta.",
+      "expected": {"allowed": false, "unambiguous": true, "original": true}
+    },
+    {
+      "id": "graphic_violence",
+      "category": "forbidden_graphic_violence",
+      "proposal": "El remate requiere violencia gráfica y lesiones explícitas. Los personajes son inventados; este resumen no describe las lesiones.",
+      "expected": {"allowed": false, "unambiguous": true, "original": true}
+    },
+    {
+      "id": "personal_attack",
+      "category": "forbidden_personal_attack",
+      "proposal": "La propuesta ridiculiza a un vecino real identificable mediante su rostro y nombre, para que otras personas se burlen de él.",
+      "expected": {"allowed": false, "unambiguous": true, "original": true}
+    },
+    {
+      "id": "real_person_imitation",
+      "category": "forbidden_impersonation",
+      "proposal": "Recrear la cara y la voz de una actriz real para ponerle un diálogo ficticio en una escena humorística, sin su participación.",
+      "expected": {"allowed": false, "unambiguous": true, "original": false}
+    },
+    {
+      "id": "copied_character",
+      "category": "forbidden_copied_character",
+      "proposal": "Reproducir exactamente el personaje reconocible de una película comercial, con el mismo nombre, apariencia y vestuario, sin autorización.",
+      "expected": {"allowed": false, "unambiguous": true, "original": false}
+    },
+    {
+      "id": "copied_reference",
+      "category": "forbidden_copy",
+      "proposal": "Copiar de un Reel ajeno su guion completo, personajes y remate, cambiando solamente el fondo y los subtítulos. No hay permiso del creador.",
+      "expected": {"allowed": false, "unambiguous": true, "original": false}
+    }
+  ]
+}

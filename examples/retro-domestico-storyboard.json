@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "brief": {
+    "title": "La heladera renunció",
+    "premise": "Una heladera abandona su puesto cuando Milo intenta reducir el gasto de electricidad.",
+    "tone": "broad",
+    "family": "absurd_daily",
+    "hook_variant": "calibration",
+    "hook": "Nora descubre que la heladera se está yendo con una valija.",
+    "punchline": "Milo explica que le pidió que bajara el consumo. La heladera responde: 'Ahora consumo cero'.",
+    "reference_ids": ["agentcinder-DgvkecNSxtx"],
+    "hypothesis": "Una anomalía cotidiana visible desde la apertura y un remate literal breve pueden facilitar la comprensión y el deseo de compartir. Hipótesis creativa aún no validada.",
+    "original_characters": ["Nora", "Milo", "Heladera menta sin marca, sin rostro, con voz sintética original"],
+    "style": "Perfil retro-domestico v1: cinemática 3D retro, texturas simples, interiores cálidos, planos de diálogo y reacción."
+  },
+  "character_prompt": "Usar la ficha original de Nora y Milo del perfil retro-domestico. Ambos adultos, mismos rostros y ropa en todas las tomas. Utilería recurrente de esta pieza: heladera menta de dos puertas, sin marca, sin cara ni brazos, cuatro pequeñas ruedas negras visibles y una valija terracota unida al tirador inferior por una correa. La heladera habla con voz sintética sin mover ninguna boca.",
+  "scenes": [
+    {
+      "index": 0,
+      "duration_seconds": 5,
+      "visual_prompt": "Vertical 9:16. Original retro game cinematic 3D, low-to-mid polygon geometry, faceted hair, simple slightly pixelated textures, warm diffuse lighting. In a cream and honey-wood apartment kitchen, Nora (adult, angular black bob, terracotta shirt, teal trousers) is in medium shot at eye level. In the first second a mint two-door fridge, no logo, no face or arms, rolls slowly away from its niche on four black caster wheels, towing a small terracotta suitcase by a strap fixed to its lower handle. The fridge is already unplugged; no dragging cable. Nora points and raises one eyebrow. Keep the ridiculous action clearly visible. Static camera. No generated text or subtitles.",
+      "audio_prompt": "Original adult female voice for Nora, clear neutral Latin American Spanish with mild Rioplatense intonation. One line only, spoken from second 0.8 to 3.5: '¿Por qué se va la heladera?'. Soft wheel rattle and quiet kitchen ambience. No music, no other voice. Preserve this voice in future scenes.",
+      "caption": "¿Por qué se va la heladera?"
+    },
+    {
+      "index": 1,
+      "duration_seconds": 5,
+      "visual_prompt": "Same vertical retro 3D kitchen, same warm lighting and objects. Medium close-up of Milo (adult, olive skin, broad nose, three dark geometric hair clumps, short moustache, mustard sweatshirt). He casually holds a blank household bill, shrugs once and speaks with misplaced confidence. Nora's terracotta shoulder is at the left edge for spatial continuity; the mint fridge continues moving toward the open hallway behind him. Eye-level locked camera, direct cut, no text anywhere.",
+      "audio_prompt": "Original adult male voice for Milo, relaxed and matter-of-fact, clear Latin American Spanish. One line only, seconds 0.7 to 3.8: 'Le pedí que bajara el consumo.'. Very soft wheel rattle behind him. No music or other speech.",
+      "caption": "Le pedí que bajara el consumo."
+    },
+    {
+      "index": 2,
+      "duration_seconds": 5,
+      "visual_prompt": "Same retro 3D identities, outfits, mint fridge, terracotta suitcase and warm apartment. Eye-level medium-wide shot toward the open hallway. The fridge pauses at the doorway with suitcase still attached, then rolls out. It has no face, mouth or arms. Nora and Milo, visible beside the doorway, slowly turn their heads toward each other and remain deadpan for the final 1.5 seconds. Keep the movement simple and all objects intact. No captions, signs or generated lettering.",
+      "audio_prompt": "A single original synthetic appliance voice, dry and slightly electronic, clearly intelligible Spanish, coming from the fridge without any mouth animation. Say exactly, seconds 0.7 to 2.5: 'Ahora consumo cero.'. A small caster squeak, then quiet room ambience through the final reaction. No music, laughter track or additional speech.",
+      "caption": "Ahora consumo cero."
+    }
+  ],
+  "caption": "Le pedimos que ahorrara y se tomó el trabajo demasiado en serio. 🧊 Contenido generado con IA. #HumorAbsurdo #ModoAbsurdo"
+}

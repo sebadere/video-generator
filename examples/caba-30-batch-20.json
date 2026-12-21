@@ -1,0 +1,562 @@
+[
+  {
+    "index": 1,
+    "title": "El comité de no interrumpir",
+    "category": "programacion",
+    "premise": "Una reunión para reducir interrupciones termina resolviéndose al desenchufar el router del cowork.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Otra reunión para entender por qué nadie termina nada?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Sí. La llamaron comité de productividad sin interrupciones."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y si desenchufo el router del cowork?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Ascenso directo, boluda. Acabás de liberar seis gerentes."
+      }
+    ],
+    "visual_hook": "Nora sostiene un router pequeño con un solo cable; Milo está hundido entre seis auriculares de reunión sobre su escritorio. Al desenchufar, todos los pilotos de los auriculares se apagan juntos. No mostrar pantallas con texto.",
+    "punchline": "Ascenso directo, boluda. Acabás de liberar seis gerentes.",
+    "setting": "Cowork pequeño de Villa Crespo, escritorio de madera, luz cálida, café y ventana urbana sin marcas.",
+    "family": "absurd_daily"
+  },
+  {
+    "index": 2,
+    "title": "La cita de guardia",
+    "category": "programacion",
+    "premise": "Milo cumple su promesa de salir un viernes llevando producción a tomar birra con él.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Trajiste el servidor a tomar birra en Chacarita?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Hice un cambio chiquito antes de cerrar todo."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y por qué le pusiste una correa?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Porque esta noche salimos los dos de guardia."
+      }
+    ],
+    "visual_hook": "Un pequeño servidor negro sin marca ocupa una silla del bar, conectado a una correa que Milo tiene en la mano. Sus luces parpadean cada vez que Milo intenta brindar. Una sola correa y un solo servidor.",
+    "punchline": "Porque esta noche salimos los dos de guardia.",
+    "setting": "Bar de barrio en Chacarita con vereda, mesa pequeña y dos vasos de birra; no mostrar consumo excesivo ni conducción.",
+    "family": "absurd_daily"
+  },
+  {
+    "index": 3,
+    "title": "Diez veces más bugs",
+    "category": "programacion",
+    "premise": "La productividad asistida por IA multiplica el trabajo pendiente en lugar de liberar la noche de Milo.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿La inteligencia artificial ya te hace todo el código?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Sí, ahora soy diez veces más productivo, supuestamente."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Entonces por qué seguís acá de madrugada?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Porque ahora debuggeo diez pelotudeces al mismo tiempo."
+      }
+    ],
+    "visual_hook": "Un patito de goma de debugging al lado de la laptop se convierte por corte en diez patitos idénticos que ocupan el escritorio. Milo queda rodeado; no usar insectos reales ni código escrito en pantalla.",
+    "punchline": "Porque ahora debuggeo diez pelotudeces al mismo tiempo.",
+    "setting": "Departamento de Almagro de madrugada, escritorio en el living, luz cálida de velador y laptop sin logos.",
+    "family": "impossible_transformation"
+  },
+  {
+    "index": 4,
+    "title": "Legacy con abdominales",
+    "category": "programacion",
+    "premise": "Un sistema precario tiene mejores ingresos que el programador que se burla de él.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Eso que tiembla abajo del escritorio es producción?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Ni lo mires, que se cae solo."
+      },
+      {
+        "speaker": "Nora",
+        "text": "Pero es una caja sostenida con cinta, boludo."
+      },
+      {
+        "speaker": "Milo",
+        "text": "Y factura. Vos tenés abdominales y seguís tercerizada."
+      }
+    ],
+    "visual_hook": "Una computadora vieja dentro de una caja de cartón, envuelta en cinta, vibra suavemente bajo un escritorio. Milo la estabiliza con una taza vacía. Todo permanece intacto; ningún choque eléctrico.",
+    "punchline": "Y factura. Vos tenés abdominales y seguís tercerizada.",
+    "setting": "Oficina chica de una empresa ficticia en Microcentro, escritorio usado y utilería sin marcas ni textos.",
+    "family": "absurd_daily"
+  },
+  {
+    "index": 5,
+    "title": "Senior con carga extra",
+    "category": "programacion",
+    "premise": "Un ascenso transforma literalmente la silla de Milo en un carro de carga para más responsabilidades.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Por qué tu silla tiene ruedas de carrito?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Me ascendieron. Ahora llevo tres equipos para adelante."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y te subieron el sueldo por ser senior?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "No, carajo. Me subieron gente arriba del lomo."
+      }
+    ],
+    "visual_hook": "La silla de oficina de Milo cambia por corte a un carrito de carga con el mismo asiento y tres cajas pequeñas sobre sus rodillas. Nora mira el carrito; no añadir personas sobre el cuerpo ni realizar caídas.",
+    "punchline": "No, carajo. Me subieron gente arriba del lomo.",
+    "setting": "Cowork de Palermo con piso de madera y escritorio compartido, sin carteles de empresas reales.",
+    "family": "impossible_transformation"
+  },
+  {
+    "index": 6,
+    "title": "La casa entendió el negocio",
+    "category": "tecnologia",
+    "premise": "Una casa inteligente identifica al dueño como el gasto prescindible y empieza a despedirlo.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Por qué tu casa inteligente te apagó todo?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Le pedí que elimine los gastos completamente innecesarios."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y por qué te está echando al pasillo?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Porque también entiende mi modelo de negocio."
+      }
+    ],
+    "visual_hook": "Una alfombra de entrada se desliza muy lentamente hacia el pasillo llevando las pantuflas vacías de Milo; una lámpara de escritorio se gira hacia la puerta como si le indicara la salida. No mover al personaje violentamente.",
+    "punchline": "Porque también entiende mi modelo de negocio.",
+    "setting": "Monoambiente de Belgrano, puerta al pasillo y una sola lámpara inteligente genérica.",
+    "family": "impossible_transformation"
+  },
+  {
+    "index": 7,
+    "title": "Arroz premium",
+    "category": "tecnologia",
+    "premise": "Milo paga tantas herramientas de organización que solo puede financiar arroz blanco para cenar.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Cuántas suscripciones tenés para organizarte mejor la vida?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Ocho. Una para acordarme de cancelar las otras."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y por qué estás comiendo arroz sin nada?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Porque esa función estaba en el plan premium."
+      }
+    ],
+    "visual_hook": "Milo cena un cuenco mínimo de arroz blanco frente a una laptop rodeada de ocho sobres idénticos sin texto. El salero de la mesa tiene un pequeño candado absurdo. No cifras ni interfaces generadas.",
+    "punchline": "Porque esa función estaba en el plan premium.",
+    "setting": "Cocina compacta de Villa Crespo, mesa para dos, estética cálida de la marca.",
+    "family": "absurd_daily"
+  },
+  {
+    "index": 8,
+    "title": "Estrés como servicio",
+    "category": "tecnologia",
+    "premise": "El reloj que promete medir el estrés se convierte en una fuente de estrés por sus alertas constantes.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Ese reloj te mide el estrés permanentemente?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Sí. Mirá cómo sube cuando llega una notificación."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y esa notificación de qué aplicación te llegó?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Del reloj: me cobra para romperme las pelotas."
+      }
+    ],
+    "visual_hook": "El reloj de Milo, apoyado sobre la mesa para verlo bien, se infla como un globo de goma con cada pitido. La pantalla permanece lisa, sin texto, marcas ni métricas de salud reales.",
+    "punchline": "Del reloj: me cobra para romperme las pelotas.",
+    "setting": "Café tranquilo de Caballito, mesa de madera, dos adultos y una ventana a la calle.",
+    "family": "impossible_transformation"
+  },
+  {
+    "index": 9,
+    "title": "La posición estable",
+    "category": "inversiones",
+    "premise": "Diversificar el portfolio de ficción también diversifica las preocupaciones; la única posición estable termina siendo acostarse.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Al final diversificaste para dormir un poco tranquilo?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Sí. Ahora tengo acciones, cripto y un emprendimiento."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y cuál de todas te está dando paz?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "La almohada, querida. Es mi única posición estable."
+      }
+    ],
+    "visual_hook": "Tres monedas grandes de colores sobre el escritorio se convierten por corte en tres pequeños despertadores genéricos. Milo tapa los tres con una almohada. Sin precios, logos, recomendaciones ni instrumentos identificables.",
+    "punchline": "La almohada, querida. Es mi única posición estable.",
+    "setting": "Living de un departamento de Núñez, escritorio junto al sillón y luz nocturna cálida.",
+    "family": "impossible_transformation"
+  },
+  {
+    "index": 10,
+    "title": "La única pasiva",
+    "category": "inversiones",
+    "premise": "Milo trabaja sin descanso para sostener un supuesto ingreso pasivo y termina dejando pasiva su vida sexual.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Ya vivís de ingresos pasivos como decías siempre?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Sí, trabajo catorce horas para que entren solos."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Entonces qué parte es pasiva en esto?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Mi vida sexual, lamentablemente. No registra ningún movimiento."
+      }
+    ],
+    "visual_hook": "Milo gira una manivela de juguete conectada a una alcancía que entrega una única moneda pequeña. Al lado hay varias tazas vacías y una rosa marchita; humor adulto verbal, sin acciones sexuales ni desnudez.",
+    "punchline": "Mi vida sexual, lamentablemente. No registra ningún movimiento.",
+    "setting": "Monoambiente de Almagro que funciona de oficina, mesa junto a un sofá.",
+    "family": "absurd_daily"
+  },
+  {
+    "index": 11,
+    "title": "Responsabilidad afectiva del trader",
+    "category": "inversiones",
+    "premise": "Milo cuida como una pareja a su cartera ficticia pero se niega a asumir cualquier responsabilidad emocional.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Por qué le pusiste una frazada al celular?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Mi cartera está en rojo. Necesita calor humano."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y si dejás de mirar cada minuto?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Soy trader, querida. Responsabilidad afectiva nunca te prometí."
+      }
+    ],
+    "visual_hook": "Un celular genérico, con pantalla lisa roja, descansa envuelto en una frazada diminuta sobre una almohada. Milo lo abanica preocupado; Nora toma distancia. No cotizaciones, pérdidas cuantificadas ni consejos financieros.",
+    "punchline": "Soy trader, querida. Responsabilidad afectiva nunca te prometí.",
+    "setting": "Living pequeño de Caballito, sofá, mantita y café frío.",
+    "family": "absurd_daily"
+  },
+  {
+    "index": 12,
+    "title": "Inversor del consorcio",
+    "category": "inversiones",
+    "premise": "Las expensas de un monoambiente hacen que Milo se sienta accionista mayoritario de su edificio.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Le estás haciendo un pitch al ascensor?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Es el único que sube en este edificio."
+      },
+      {
+        "speaker": "Nora",
+        "text": "Pero pagás expensas por un monoambiente en Caballito."
+      },
+      {
+        "speaker": "Milo",
+        "text": "Por eso, flaca. Soy el inversor mayoritario del consorcio."
+      }
+    ],
+    "visual_hook": "La puerta de un ascensor antiguo cambia por corte a una puerta de bóveda dorada, manteniendo el mismo marco. Milo le presenta un sobre vacío como si fuera un inversor. No importes, bancos ni logotipos.",
+    "punchline": "Por eso, flaca. Soy el inversor mayoritario del consorcio.",
+    "setting": "Hall modesto de un edificio de Caballito, piso de mosaicos y ascensor cerrado.",
+    "family": "impossible_transformation"
+  },
+  {
+    "index": 13,
+    "title": "La deuda hace volumen",
+    "category": "actividad_fisica",
+    "premise": "La compra de suplementos crece más rápido que los resultados de entrenamiento del protagonista.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Le pusiste cinturón de campeón al tacho?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Es proteína importada. Sale más que el gimnasio."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y cuál de los dos está creciendo más?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Mi deuda, carajo. Esa sí entrena todos los días."
+      }
+    ],
+    "visual_hook": "Un tarro de suplemento completamente genérico y sin letras, con cinturón de campeón de juguete, crece por corte hasta ocupar la silla al lado de Milo. No indicar dosis ni propiedades del suplemento.",
+    "punchline": "Mi deuda, carajo. Esa sí entrena todos los días.",
+    "setting": "Cocina de departamento en Belgrano, bolso de gimnasio cerrado junto a la mesa.",
+    "family": "impossible_transformation"
+  },
+  {
+    "index": 14,
+    "title": "Escalar horizontalmente",
+    "category": "actividad_fisica",
+    "premise": "Milo viste la excusa de saltearse piernas con lenguaje de optimización y escalabilidad.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Por qué tus piernas tienen rueditas de oficina?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Estoy optimizando el gasto energético para ganar masa."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿No será que otra vez salteaste las piernas?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "No seas básica. Yo estoy escalando horizontalmente, carajo."
+      }
+    ],
+    "visual_hook": "Las zapatillas marrones de Milo se convierten por corte en zapatillas con pequeñas ruedas de silla; él se desliza apenas unos centímetros sobre suelo plano. No mostrar ejercicios peligrosos, lesiones ni pesos en movimiento.",
+    "punchline": "No seas básica. Yo estoy escalando horizontalmente, carajo.",
+    "setting": "Zona de descanso de un gimnasio ficticio en Villa Crespo, banco y colchonetas sin marcas.",
+    "family": "impossible_transformation"
+  },
+  {
+    "index": 15,
+    "title": "El negocio del pádel",
+    "category": "actividad_fisica",
+    "premise": "Milo convierte el pádel en networking, pero el único que expande su negocio es quien lo atiende después.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Pagaste pádel para entrenar o para cerrar negocios?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Las dos. Acá conocés gente de alto rendimiento."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y cuántos clientes cerraste desde que empezaste, boludo?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Ninguno. Pero el kinesiólogo ya compró otra cancha."
+      }
+    ],
+    "visual_hook": "Milo abre un maletín ejecutivo y adentro solo hay una paleta de pádel y una pelota. Se sienta en el banco con cuidado; no mostrar lesión, tratamiento ni recomendaciones médicas.",
+    "punchline": "Ninguno. Pero el kinesiólogo ya compró otra cancha.",
+    "setting": "Banco junto a una cancha de pádel ficticia de Núñez, ambos adultos con su ropa de identidad habitual.",
+    "family": "absurd_daily"
+  },
+  {
+    "index": 16,
+    "title": "Dormir no tiene afiliados",
+    "category": "actividad_fisica",
+    "premise": "Milo solo acepta hábitos de bienestar que puedan venderse con un código de descuento.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Abrazás hielo para rendir mejor en el gimnasio?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Sí: baño frío, ayuno y respiración, todo optimizado."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y dormir ocho horas alguna vez lo probaste?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "No tiene código de descuento, no me sirve."
+      }
+    ],
+    "visual_hook": "Milo sostiene una bolsa térmica de utilería azul contra su buzo, rodeado de gadgets genéricos, mientras al lado hay una almohada intacta. No inmersión, hielo directo en piel ni demostración de una práctica peligrosa.",
+    "punchline": "No tiene código de descuento, no me sirve.",
+    "setting": "Living de Palermo al amanecer, persianas, sofá y utilería de bienestar sin marcas.",
+    "family": "absurd_daily"
+  },
+  {
+    "index": 17,
+    "title": "El primer exit",
+    "category": "negocios",
+    "premise": "El primer exit del fundador consiste en abandonar el cowork cuando se termina la promoción.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Qué hacés practicando tu salida con esa valija?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Soy fundador. Estoy preparando mi primer gran exit."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Vendiste la empresa o conseguiste una ronda, boludo?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "No, se terminó el descuento del coworking."
+      }
+    ],
+    "visual_hook": "Milo lleva una valija abierta que contiene únicamente su laptop y la planta del escritorio. Practica una salida solemne por la puerta mientras Nora lo observa; nada de carteles ni contratos escritos.",
+    "punchline": "No, se terminó el descuento del coworking.",
+    "setting": "Entrada de un cowork ficticio de Chacarita, recepción sencilla y puerta de vidrio sin logos.",
+    "family": "absurd_daily"
+  },
+  {
+    "index": 18,
+    "title": "Presupuesto de papel higiénico",
+    "category": "negocios",
+    "premise": "Cada pedido de un cambio chiquito degrada el presupuesto del freelancer hasta volverlo papel higiénico.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Tu presupuesto se convirtió en papel higiénico?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "El cliente pidió otro cambio chiquito, boluda."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y le aclaraste que se cobra aparte?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Sí. Me pagó con visibilidad, el hijo de puta."
+      }
+    ],
+    "visual_hook": "Milo sostiene una hoja en blanco; tras un corte aparece un rollo de papel higiénico limpio en la misma mano. No baño, suciedad ni texto en la hoja; Nora señala el cambio.",
+    "punchline": "Sí. Me pagó con visibilidad, el hijo de puta.",
+    "setting": "Mesa de trabajo freelance en Almagro, laptop, mate y luz de tarde.",
+    "family": "impossible_transformation"
+  },
+  {
+    "index": 19,
+    "title": "El café escalable",
+    "category": "negocios",
+    "premise": "Un emprendedor confunde achicar la porción de café con escalar el negocio y vender una experiencia boutique.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Por qué tu cafetería vende café en dedales?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Achiqué el producto para escalar el margen, obvio."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y si el cliente se queja del tamaño?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Le digo que no entiende la experiencia boutique."
+      }
+    ],
+    "visual_hook": "Una taza de café blanca sobre un plato grande se convierte por corte en una taza del tamaño de un dedal; el plato conserva su tamaño. Milo la presenta con solemnidad exagerada y Nora mira el dedal.",
+    "punchline": "Le digo que no entiende la experiencia boutique.",
+    "setting": "Cafetería ficticia de especialidad en Palermo, barra de madera y cerámica neutra sin marcas.",
+    "family": "impossible_transformation"
+  },
+  {
+    "index": 20,
+    "title": "Mentoría con vos mismo",
+    "category": "negocios",
+    "premise": "Milo reemplaza a un mentor complaciente por un espejo y descubre cómo cobrar por una conversación vacía.",
+    "dialogue": [
+      {
+        "speaker": "Nora",
+        "text": "¿Por qué tu mentor nuevo es un espejo?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Me cobra por escuchar ideas que ya tenía."
+      },
+      {
+        "speaker": "Nora",
+        "text": "¿Y qué aprendiste después de pagarle seis sesiones?"
+      },
+      {
+        "speaker": "Milo",
+        "text": "Que debería cobrarte por esta conversación, boluda."
+      }
+    ],
+    "visual_hook": "Milo hace una videollamada simulada frente a un espejo de mesa, con un sobre vacío a su lado. Nora entra en el encuadre y él le ofrece otro sobre. Mantener una reflexión coherente, sin pantallas ni textos.",
+    "punchline": "Que debería cobrarte por esta conversación, boluda.",
+    "setting": "Oficina doméstica de Villa Crespo, escritorio cálido, espejo sencillo y planta pequeña.",
+    "family": "absurd_daily"
+  }
+]

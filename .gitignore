@@ -1,0 +1,42 @@
+.venv/
+.env
+data/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+
+# Credenciales, bases locales y entregas de producción
+.env.*
+!.env.example
+*.pem
+*.key
+*.db
+*.db-*
+*.sqlite*
+*.dump
+*.mp4
+*.mov
+*.webm
+*.zip
+*.log
+*.py[cod]
+.coverage
+build/
+dist/
+
+# Bitácoras y materiales de grabación locales. El README usa dos imágenes.
+/docs/caba-30-production-status.md
+/docs/caba-30-batch.md
+/docs/piloto-*.md
+/docs/adk-youtube/*
+!/docs/adk-youtube/placas/
+!/docs/adk-youtube/capturas/
+/docs/adk-youtube/placas/*
+/docs/adk-youtube/capturas/*
+!/docs/adk-youtube/placas/01-piloto.png
+!/docs/adk-youtube/capturas/01-simulacion-produccion.png
+
+# Ajustes de Docker de cada equipo
+/compose.override.yaml

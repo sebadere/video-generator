@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Tu laboratorio de videos originales: investigar, crear, publicar y aprender.">
+  <title>Modo Absurdo · Fábrica de videos</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/feedback.css">
+  <script src="/static/feedback.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir al contenido</a>
+  <aside class="sidebar" aria-label="Navegación principal">
+    <a class="brand" href="#overview" aria-label="Modo Absurdo, inicio">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span>MODO<br><strong>ABSURDO<span class="brand-dot">.</span></strong></span>
+    </a>
+    <div class="workspace-label">TU FÁBRICA CREATIVA</div>
+    <nav class="navigation">
+      <button class="nav-item active" data-view="overview" aria-current="page"><span aria-hidden="true">◫</span> Resumen</button>
+      <a class="nav-item nav-live" href="/live" title="Ver fábrica en vivo"><span aria-hidden="true">◉</span> Ver fábrica en vivo</a>
+      <button class="nav-item" data-view="references"><span aria-hidden="true">⌕</span> Referencias <span class="nav-count" id="reference-count">—</span></button>
+      <button class="nav-item" data-view="production"><span aria-hidden="true">▷</span> Producción <span class="nav-count" id="run-count">—</span></button>
+      <button class="nav-item" data-view="results"><span aria-hidden="true">▥</span> Resultados</button>
+      <button class="nav-item" data-view="settings"><span aria-hidden="true">⚙</span> Configuración</button>
+    </nav>
+    <div class="sidebar-note">
+      <span class="small-label">LA IDEA</span>
+      <p>Más creatividad.<br>Mejores preguntas.<br><strong>Aprendizaje real.</strong></p>
+      <div class="local-indicator"><span class="status-dot"></span> Laboratorio local</div>
+    </div>
+    <div class="sidebar-footer"><span>ADK + Gemini</span><span>v0.1</span></div>
+  </aside>
+
+  <div class="workspace">
+    <header class="topbar">
+      <div class="breadcrumb">Laboratorio <span>/</span> <strong id="current-view">Resumen</strong></div>
+      <div class="topbar-actions">
+        <span class="badge badge-neutral" id="mode-badge">Conectando</span>
+        <span class="connection" id="connection-state" role="status">Esperando datos</span>
+        <button class="icon-button" id="refresh-button" title="Actualizar datos" aria-label="Actualizar datos">↻</button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="notice notice-demo" id="demo-notice" hidden><span aria-hidden="true">◉</span><div><strong>Modo de prueba.</strong> Los videos y resultados de este modo son demostraciones locales. No consumen créditos ni se publican en redes.</div></div>
+      <div class="notice notice-warning" id="paused-notice" hidden><span aria-hidden="true">Ⅱ</span><div><strong>Fábrica en pausa.</strong> No se iniciarán nuevas producciones hasta que la reanudes.</div></div>
+      <div class="notice notice-error" id="error-notice" role="alert" hidden></div>
+
+      <section class="view" id="view-overview" aria-labelledby="overview-title">
+        <div class="page-heading">
+          <div><div class="eyebrow">DE LA IDEA AL APRENDIZAJE</div><h1 id="overview-title">Tu próximo experimento.</h1><p>Un espacio para crear cosas improbables y descubrir qué conecta.</p></div>
+          <button class="button button-secondary pause-toggle" id="pause-button">Pausar fábrica</button>
+        </div>
+
+        <div class="overview-grid">
+          <section class="card creative-card" aria-labelledby="create-title">
+            <div class="card-eyebrow"><span class="pill">ESTUDIO CREATIVO</span><span>01 / IDEA</span></div>
+            <h2 id="create-title">¿Y si lo cotidiano<br>se volviera absurdo?</h2>
+            <p>Proponé una situación o dejá que el director creativo encuentre el siguiente giro.</p>
+            <form id="create-form">
+              <label class="sr-only" for="topic">Tema opcional del video</label>
+              <textarea id="topic" name="topic" rows="2" maxlength="1000" placeholder="Por ejemplo: un carpincho intenta organizar una reunión…"></textarea>
+              <div class="create-footer"><span>10–20 s <span>·</span> Vertical <span>·</span> Original</span><button class="button button-primary" id="create-button" type="submit">Crear video <span aria-hidden="true">↗</span></button></div>
+            </form>
+          </section>
+          <section class="card budget-card" aria-labelledby="budget-title">
+            <div class="section-label"><h2 id="budget-title">Presupuesto del mes</h2><span class="mini-icon" aria-hidden="true">$</span></div>
+            <div class="budget-value" id="budget-spent">—</div>
+            <p class="budget-subtitle">contabilizados de <strong id="budget-limit">—</strong><br>Incluye estimaciones conservadoras.</p>
+            <div class="budget-track" role="progressbar" aria-label="Presupuesto utilizado y reservado" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="budget-progress"><span id="budget-spent-bar"></span><span id="budget-reserved-bar"></span></div>
+            <div class="budget-legend"><span><i class="legend-dot"></i> Contabilizado</span><span><i class="legend-dot reserved"></i> Reservado</span></div>
+            <dl class="budget-breakdown"><div><dt>Disponible</dt><dd id="budget-available">—</dd></div><div><dt>En reserva</dt><dd id="budget-reserved">—</dd></div><div><dt>Provisión de almacenamiento</dt><dd id="storage-provision">—</dd></div><div><dt>Límite por candidato</dt><dd id="candidate-limit">—</dd></div></dl>
+          </section>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-label">Originales creados</span><strong id="stat-originals">—</strong><span class="stat-detail" id="stat-target">Meta mensual: —</span></article>
+          <article class="stat-card"><span class="stat-label">Publicaciones</span><strong id="stat-publications">—</strong><span class="stat-detail" id="stat-publication-detail">Con publicación confirmada</span></article>
+          <article class="stat-card"><span class="stat-label">Referencias audiovisuales</span><strong id="stat-references">—</strong><span class="stat-detail" id="stat-coverage">Cobertura observada</span></article>
+          <article class="stat-card"><span class="stat-label">Compartidos / 1.000 alcanzados</span><strong id="stat-sharing">—</strong><span class="stat-detail">Instagram · ventana de 7 días</span></article>
+        </div>
+
+        <section class="card pipeline-card" aria-labelledby="pipeline-title">
+          <div class="section-heading"><div><h2 id="pipeline-title">Cada video tiene un recorrido</h2><p>Las ideas avanzan cuando pasan los controles.</p></div><a class="text-button pipeline-live" href="/live">Ver fábrica en vivo <span aria-hidden="true">→</span></a></div>
+          <ol class="pipeline">
+            <li><span class="pipeline-number">01</span><strong>Investigar</strong><span>Referencias y patrones</span></li>
+            <li><span class="pipeline-number">02</span><strong>Imaginar</strong><span>Guion y storyboard</span></li>
+            <li><span class="pipeline-number gate">03</span><strong>Validar</strong><span>Política y presupuesto</span></li>
+            <li><span class="pipeline-number">04</span><strong>Producir</strong><span>Escenas, audio y montaje</span></li>
+            <li><span class="pipeline-number gate">05</span><strong>Evaluar</strong><span>Calidad del resultado</span></li>
+            <li><span class="pipeline-number">06</span><strong>Aprender</strong><span>Publicar y medir</span></li>
+          </ol>
+        </section>
+
+        <section class="card" aria-labelledby="recent-title"><div class="section-heading"><div><h2 id="recent-title">En el estudio</h2><p>Las últimas piezas y el estado de su producción.</p></div><button class="text-button" data-open="production">Ver producción <span aria-hidden="true">→</span></button></div><div id="recent-runs"></div></section>
+      </section>
+
+      <section class="view" id="view-references" aria-labelledby="references-title" hidden>
+        <div class="page-heading"><div><div class="eyebrow">OBSERVAR ANTES DE CREAR</div><h1 id="references-title">Biblioteca de referencias.</h1><p>Formato, ritmo y estilo, con evidencia de lo que realmente se pudo analizar.</p></div><button class="button button-primary" id="discover-button">Buscar referencias <span aria-hidden="true">↗</span></button></div>
+        <section class="card" aria-labelledby="catalog-title">
+          <div class="section-heading"><h2 id="catalog-title">Catálogo de Modo Absurdo</h2><span id="catalog-count" aria-live="polite"></span></div>
+          <div id="catalog-list"></div>
+          <div class="filter-bar"><button class="text-button" type="button" id="catalog-prev" disabled>← Anteriores</button><button class="text-button" type="button" id="catalog-next" disabled>Siguientes →</button></div>
+        </section>
+        <div class="reference-layout">
+          <section class="card reference-form-card"><h2>Sumar una referencia</h2><p class="muted">Agregá su enlace de origen y, si está disponible, un archivo local para analizar.</p><form id="reference-form" class="stacked-form">
+            <label for="reference-url">Enlace de origen<input id="reference-url" name="url" type="url" placeholder="https://…" maxlength="2000" required></label>
+            <label for="reference-creator">Creador<input id="reference-creator" name="creator" placeholder="Nombre o @cuenta" maxlength="200" required></label>
+            <label for="reference-caption">Contexto<textarea id="reference-caption" name="caption" rows="3" maxlength="4000" placeholder="Qué te llamó la atención…"></textarea></label>
+            <label for="reference-path">Archivo local <span class="optional">opcional</span><input id="reference-path" name="media_path" placeholder="data/references/video.mp4" maxlength="2000"></label>
+            <label class="checkbox-label"><input id="reference-authorized" name="authorized" type="checkbox"><span>Este archivo está disponible para el análisis previsto.</span></label>
+            <button class="button button-primary" type="submit">Agregar referencia</button>
+          </form></section>
+          <div><div class="coverage-strip" id="coverage-summary"></div><div id="reference-list" class="reference-list"></div></div>
+        </div>
+      </section>
+
+      <section class="view" id="view-production" aria-labelledby="production-title" hidden>
+        <div class="page-heading"><div><div class="eyebrow">IDEAS QUE TOMAN FORMA</div><h1 id="production-title">Mesa de producción.</h1><p>De la primera hipótesis al archivo final, sin perder el recorrido.</p></div><button class="button button-primary" data-open="overview">Nueva idea <span aria-hidden="true">+</span></button></div>
+        <p class="production-gallery-link"><a href="/batches/caba-30-20261209">Ver la tanda CABA y dejar opiniones <span aria-hidden="true">→</span></a></p>
+        <div class="filter-bar"><div class="segmented-control" aria-label="Filtrar producciones"><button class="active" data-filter="all" aria-pressed="true">Todas</button><button data-filter="active" aria-pressed="false">En proceso</button><button data-filter="ready" aria-pressed="false">Listas</button><button data-filter="attention" aria-pressed="false">Para revisar</button></div><label class="search-label"><span aria-hidden="true">⌕</span><input id="run-search" type="search" aria-label="Buscar producción" placeholder="Buscar una pieza…"></label></div>
+        <div id="production-list" class="production-list"></div>
+      </section>
+
+      <section class="view" id="view-results" aria-labelledby="results-title" hidden>
+        <div class="page-heading"><div><div class="eyebrow">DATOS CON CONTEXTO</div><h1 id="results-title">Lo que vamos aprendiendo.</h1><p>Comparar piezas a la misma edad. Conservar la incertidumbre.</p></div><span class="badge badge-neutral">VENTANA PRINCIPAL · 7 DÍAS</span></div>
+        <section class="card learning-intro"><div><h2>Compartir es una señal de conexión.</h2><p>El objetivo principal cuenta eventos de compartir por cada 1.000 cuentas alcanzadas. Alcance, retención y seguidores aportan el contexto.</p></div><div class="formula">1.000 × compartidos <span>÷ alcance</span></div></section>
+        <div class="results-grid"><section class="card"><div class="section-heading"><h2>Experimentos</h2><span class="badge badge-green">UNA VARIABLE A LA VEZ</span></div><div id="experiment-results"></div></section><section class="card"><h2>Antes de sacar conclusiones</h2><ul class="principles"><li>Primeras 20 piezas para calibrar.</li><li>Resultados separados por plataforma y cuenta.</li><li>Datos ausentes se conservan como ausentes.</li><li>Una mejora necesita evidencia y controles de retención.</li></ul></section></div>
+        <div class="results-grid"><section class="card"><div class="section-heading"><div><h2>Lo que estamos aprendiendo</h2><p>Hipótesis basadas en referencias y resultados propios.</p></div></div><div id="learning-insights"></div></section><section class="card"><div class="section-heading"><h2>Audiencia en siete días</h2></div><div class="followers-value" id="followers-change">—</div><p class="followers-label">cambio absoluto de seguidores</p><p class="muted" id="followers-context">Todavía faltan dos observaciones comparables de una cuenta real.</p><p class="helper audience-note">Este cambio corresponde a la cuenta completa. No se atribuye a un video individual.</p></section></div>
+        <section class="card"><div class="section-heading"><div><h2>Observaciones de rendimiento</h2><p>Hora de captura real y ventana prevista para cada lectura.</p></div></div><div class="table-scroll"><table class="data-table"><thead><tr><th>Pieza / plataforma</th><th>Ventana</th><th>Capturada</th><th>Alcance</th><th>Compartidos</th><th>Vistas</th><th>Retención media</th></tr></thead><tbody id="metrics-body"></tbody></table></div><div id="metrics-empty"></div></section>
+        <section class="card"><div class="section-heading"><h2>Publicaciones</h2></div><div id="publication-list"></div></section>
+      </section>
+
+      <section class="view" id="view-settings" aria-labelledby="settings-title" hidden>
+        <div class="page-heading"><div><div class="eyebrow">UNA BASE PARA CREAR</div><h1 id="settings-title">Tu laboratorio, a punto.</h1><p>Capacidades disponibles, límites y acceso al panel.</p></div></div>
+        <div class="settings-grid"><section class="card"><h2>Configuración activa</h2><dl class="settings-list" id="settings-list"></dl><p class="helper">Los límites y las cuentas se configuran en el entorno local de la aplicación. No se muestran claves de proveedores en este panel.</p></section><section class="card"><h2>Acceso a esta sesión</h2><p class="muted">Si configuraste un token para proteger el panel, ingresalo aquí. Solo se guarda durante esta sesión del navegador.</p><form id="token-form" class="stacked-form"><label for="admin-token">Token del panel<input id="admin-token" type="password" autocomplete="off" placeholder="Token local" maxlength="500"></label><div class="button-row"><button class="button button-primary" type="submit">Conectar</button><button class="button button-secondary" type="button" id="clear-token">Olvidar token</button></div></form><div class="local-note"><span aria-hidden="true">◷</span><p>La fábrica trabaja mientras tu Mac y el proceso estén disponibles. Al volver, recupera el trabajo pendiente.</p></div></section></div>
+        <section class="card"><div class="section-heading"><div><h2>Conexiones y capacidades</h2><p>Una integración solo se activa cuando sus requisitos están disponibles.</p></div></div><div id="capabilities-list" class="capabilities-grid"></div></section>
+      </section>
+      <footer class="main-footer"><span>Contenido original. Decisiones trazables.</span><span id="last-updated">Todavía sin sincronizar</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

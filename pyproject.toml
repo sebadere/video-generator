@@ -1,0 +1,34 @@
+[project]
+name = "video-factory"
+version = "0.1.0"
+description = "An auditable ADK video production and experimentation factory"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "google-adk>=2.16,<3", "google-genai>=3.8,<4", "fastapi>=0.115",
+  "uvicorn>=0.34", "pydantic-settings>=2.8", "sqlalchemy>=2.0",
+  "psycopg[binary,pool]>=3.2", "procrastinate>=3.0", "httpx>=0.28",
+  "boto3>=1.35", "jinja2>=3.1", "python-multipart>=0.0.20",
+  "numpy>=2.0", "typer>=0.15", "pillow>=11.0",
+]
+
+[project.scripts]
+factory = "video_factory.cli:app"
+
+[dependency-groups]
+dev = ["pytest>=8.3", "pytest-asyncio>=0.25", "ruff>=0.11"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
